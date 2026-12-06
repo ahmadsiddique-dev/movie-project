@@ -1,0 +1,59 @@
+
+[
+  {
+    "title": "Guardians of the Galaxy",
+    "releaseDate": "2014-08-01",
+    "director": "James Gunn",
+    "genre": "Action, Adventure, Science Fiction",
+    "rating": "8.0/10",
+    "imageUrl": null
+  },
+  {
+    "title": "Guardians of the Galaxy Vol. 2",
+    "releaseDate": "2017-05-05",
+    "director": "James Gunn",
+    "genre": "Action, Adventure, Science Fiction",
+    "rating": "7.6/10",
+    "imageUrl": null
+  },
+  {
+    "title": "Avengers: Infinity War",
+    "releaseDate": "2018-04-27",
+    "director": "Anthony Russo, Joe Russo",
+    "genre": "Action, Adventure, Science Fiction",
+    "rating": "8.4/10",
+    "imageUrl": null
+  },
+  {
+    "title": "Avengers: Endgame",
+    "releaseDate": "2019-04-26",
+    "director": "Anthony Russo, Joe Russo",
+    "genre": "Action, Adventure, Science Fiction",
+    "rating": "8.4/10",
+    "imageUrl": null
+  },
+  {
+    "title": "Thor: Love and Thunder",
+    "releaseDate": "2022-07-08",
+    "director": "Taika Waititi",
+    "genre": "Action, Adventure, Comedy",
+    "rating": "6.1/10",
+    "imageUrl": null
+  },
+  {
+    "title": "The Guardians of the Galaxy Holiday Special",
+    "releaseDate": "2022-11-25",
+    "director": "James Gunn",
+    "genre": "Adventure, Comedy, Science Fiction",
+    "rating": "6.9/10",
+    "imageUrl": null
+  },
+  {
+    "title": "Guardians of the Galaxy Vol. 3",
+    "releaseDate": "2023-05-05",
+    "director": "James Gunn",
+    "genre": "Action, Adventure, Comedy",
+    "rating": "7.9/10",
+    "imageUrl": null
+  }
+]
