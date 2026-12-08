@@ -5,6 +5,15 @@ const nextConfig: NextConfig = {
   experimental: {
     agentFeedback: true,
   },
+  images: {
+    remotePatterns: [
+    {
+      protocol: "https",
+      hostname: "cdn.hackclub.com",
+      pathname: "/**",
+    },
+  ],
+  },
   cacheComponents: true,
   partialPrefetching: true,
   turbopack: {

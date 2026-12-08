@@ -1,8 +1,9 @@
 
 import { IconCloudUpload } from "@tabler/icons-react";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
-import { GetCharacters } from "./_components/getCharacters";
+import { Characters } from "./_components/Characters";
 import { Suspense } from "react";
+import Actors from "./_components/Actors";
 
 const page = () => {
   return (
@@ -23,10 +24,16 @@ const page = () => {
           </TabsList>
           <TabsContent className="py-8 " value="character">
             <Suspense fallback={<div>Loading...</div>}>
-              <GetCharacters />
+              <Characters />
             </Suspense>
           </TabsContent>
-          <TabsContent value="actors">Change your password here.</TabsContent>
+          <TabsContent value="actors">
+            <TabsContent className="py-8 " value="character">
+            <Suspense fallback={<div>Loading...</div>}>
+              <Actors />
+            </Suspense>
+          </TabsContent>
+          </TabsContent>
           <TabsContent value="movies">Change your password here.</TabsContent>
         </Tabs>
       </div>
