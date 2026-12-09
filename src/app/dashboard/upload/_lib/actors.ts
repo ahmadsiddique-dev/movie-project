@@ -1,3 +1,5 @@
+'use server';
+
 import { ActorTable } from '@/db/schema/schema'
 import { db } from '@/utils/db'
 
@@ -11,7 +13,18 @@ async function fetchActors(
         limit: number
     }
 ) {
-    return ("Hello brother")
+    const actors = await db
+    .select()
+    .from(ActorTable)
+    .limit(limit+1)
+    .offset(offset)
+
+    const hasNextPage = actors.length > limit;
+
+    return {
+        hasNextPage,
+        actors: actors.slice(0, limit)
+    }
 }
 
 
